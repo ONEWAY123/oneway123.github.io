@@ -23,10 +23,15 @@ h1,h2,h3{letter-spacing:-.02em;line-height:1.35;text-wrap:balance}
 .apps{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
 .panel{color:#f4f2ed;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;padding:40px 32px 0;--link:#f4f2ed}
 .filmhanroll{background:#1b1413}.shiftune{background:#24284a}
+.recipenote{background:#14342d}
 .panel h2{font-size:30px;margin:0 0 6px}
 .panel p{margin:0 0 20px;color:#d3d0ca}
 .panel img{display:block;width:min(270px,76%);height:auto;margin:36px auto -190px}
 .shiftune.panel p{color:#cdd3f3}
+.recipenote.panel p{color:#c3ddd5}
+.soon{border:1px solid #7fe3c4;color:#7fe3c4;font-weight:600;font-size:16px;border-radius:12px;padding:9px 18px}
+.recipenote img{margin-bottom:-120px}
+@media (min-width:872px){.recipenote{grid-column:1/-1;flex-direction:row;justify-content:space-between;gap:32px;max-height:440px}.recipenote img{margin:0 72px 0 0;width:270px;flex:none;align-self:flex-start}}
 .acts{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
 .acts a{padding:8px 0;font-size:16px}
 .acts a.btn{background:#f4f2ed;color:#17181c;text-decoration:none;font-weight:600;border-radius:12px;padding:10px 18px}
